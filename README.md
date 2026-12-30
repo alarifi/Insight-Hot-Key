@@ -4,8 +4,8 @@
   <p><strong>Bilingual Windows Global Hotkey Launcher & Window Switcher</strong></p>
   <p>
     <a href="./README.ar.md">العربية</a> ·
-    <a href="https://software.insight-ye.com/software/insight-hotkey">Official Product Page</a> ·
-    <a href="https://github.com/alarifi/Insight-Hot-Key/releases">GitHub Releases</a>
+    Official Product Page ·
+    GitHub Releases
   </p>
 </div>
 
@@ -30,8 +30,8 @@ Launches apps, folders, and window switches via custom keyboard shortcuts withou
 ## Direct Downloads & Integrity Verification
 | Edition | Download Link | File Size | SHA-256 Checksum |
 |---|---|---|---|
-| **Setup Installer** | [InsightHotKey_Setup_v1.0.0_x64.exe](https://github.com/alarifi/Insight-Hot-Key/releases/download/v1.0.0/InsightHotKey_Setup_v1.0.0_x64.exe) | 2.61 MB (2,736,742 bytes) | `0f7db8f8f3bfb992260ae0981e552a32e01b3dc82d699d4272d7e5826c1c81ef` |
-| **Portable ZIP** | [InsightHotKey_v1.0.0_Portable.zip](https://github.com/alarifi/Insight-Hot-Key/releases/download/v1.0.0/InsightHotKey_v1.0.0_Portable.zip) | 0.42 MB (440,320 bytes) | `57e505a8a468fe039d4cc6ee5e830c1b704dd1428385cb6f212a59eea8d4aad4` |
+| **Setup Installer** | InsightHotKey_Setup_v1.0.0_x64.exe | 2.61 MB (2,736,742 bytes) | `0f7db8f8f3bfb992260ae0981e552a32e01b3dc82d699d4272d7e5826c1c81ef` |
+| **Portable ZIP** | InsightHotKey_v1.0.0_Portable.zip | 0.42 MB (440,320 bytes) | `57e505a8a468fe039d4cc6ee5e830c1b704dd1428385cb6f212a59eea8d4aad4` |
 
 > **Note:** SHA-256 verifies file integrity against corruption or tampering; it is **not** an Authenticode digital signature. Executables are currently unsigned.
 
@@ -57,5 +57,9 @@ Yes, core Windows combinations are guarded.
 - **Privacy:** Stores shortcut configurations locally only.
 
 ## Support & Official Website
-- **Official Website:** [https://software.insight-ye.com/software/insight-hotkey](https://software.insight-ye.com/software/insight-hotkey)
-- **Issue Tracker:** [GitHub Issues](https://github.com/alarifi/Insight-Hot-Key/issues)
+- **Official Website:** 
+- **Issue Tracker:** GitHub Issues
+
+---
+
+<div align="center"><strong>If you find this project useful, please consider starring this repository and sharing your feedback!</strong></div>
